@@ -4,5 +4,5 @@
 - [x] Set up pre-commit hooks
 - [x] Add Gitleaks for secret scanning
 - [x] Configure GitHub Actions for the repo
-- [ ] Define centralized workflow templates repos
+- [x] Define centralized workflow templates repos
 - [ ] Protect production/release branches from force pushes on the remote
