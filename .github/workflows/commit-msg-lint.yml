@@ -10,4 +10,4 @@ concurrency:
 
 jobs:
   lint:
-    uses: thangphan/workflow-templates/.github/workflows/commit-msg-lint.yml@v1
+    uses: ptanthang/workflow-templates/.github/workflows/commit-msg-lint.yml@v1
