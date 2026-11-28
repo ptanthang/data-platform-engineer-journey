@@ -1,4 +1,1 @@
-SELECT
-    a,
-    b
-FROM my_table
+SELECT a, b  FROM my_table
