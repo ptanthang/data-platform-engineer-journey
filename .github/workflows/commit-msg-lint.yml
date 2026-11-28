@@ -4,23 +4,10 @@ on:
   pull_request:
     branches: [main]
 
-jobs:
-  commit-msg:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v5
-        with:
-          fetch-depth: 0
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
-      - name: Check commit messages
-        run: |
-          fail=0
-          tmp=$(mktemp)
-          for sha in $(git rev-list ${{ github.event.pull_request.base.sha }}..${{ github.event.pull_request.head.sha }}); do
-            git log -1 --format=%B "$sha" > "$tmp"
-            if ! scripts/check-commit-msg.sh "$tmp"; then
-              echo "::error::Bad commit $sha"
-              fail=1
-            fi
-          done
-          exit $fail
+jobs:
+  lint:
+    uses: thangphan/workflow-templates/.github/workflows/commit-msg-lint.yml@v1

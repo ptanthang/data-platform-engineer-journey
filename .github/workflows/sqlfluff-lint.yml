@@ -8,17 +8,12 @@ on:
     branches: [main]
     paths: ['**/*.sql']
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  sqlfluff:
-    runs-on: ubuntu-latest
-
-    steps:
-      - uses: actions/checkout@v5
-
-      - uses: actions/setup-python@v6
-        with:
-          python-version: '3.12'
-
-      - run: pip install sqlfluff
-
-      - run: sqlfluff lint --dialect postgres .
+  lint:
+    uses: thangphan/workflow-templates/.github/workflows/sqlfluff-lint.yml@v1
+    with:
+      dialect: postgres
