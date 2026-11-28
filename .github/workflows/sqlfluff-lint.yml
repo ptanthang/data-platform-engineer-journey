@@ -1,9 +1,6 @@
 name: Sqlfluff Lint
 
 on:
-  push:
-    branches: [main]
-    paths: ['**/*.sql']
   pull_request:
     branches: [main]
     paths: ['**/*.sql']
