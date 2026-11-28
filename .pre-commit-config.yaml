@@ -6,3 +6,10 @@ repos:
     hooks:
     -   id: trailing-whitespace
     -   id: check-yaml
+-   repo: local
+    hooks:
+    -   id: commit-msg-format
+        name: commit-msg-format
+        language: script
+        stages: [commit-msg]
+        entry: scripts/check-commit-msg.sh
