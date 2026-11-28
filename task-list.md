@@ -1,7 +1,7 @@
 # Task List
 
-- [ ] implement sqlfluff and make sure that it's only run for changed files
-- [ ] implement pre-commit hooks
-- [ ] implement git leaks
-- [ ] implement github actions for repo
-- [ ] prevent force push to production/release branch in remote repo
+- [ ] Add SQLFluff linting, scoped to changed files only
+- [ ] Set up pre-commit hooks
+- [ ] Add Gitleaks for secret scanning
+- [ ] Configure GitHub Actions for the repo
+- [ ] Protect production/release branches from force pushes on the remote
