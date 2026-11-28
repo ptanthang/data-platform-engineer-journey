@@ -15,4 +15,4 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install sqlfluff
-      - run: sqlfluff lint --dialect ansi .
+      - run: sqlfluff lint --dialect postgres .
