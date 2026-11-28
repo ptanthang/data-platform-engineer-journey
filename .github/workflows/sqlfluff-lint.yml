@@ -1,4 +1,4 @@
-name: Lint
+name: Sqlfluff Lint
 
 on:
   push:
