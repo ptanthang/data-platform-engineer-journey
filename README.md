@@ -6,6 +6,7 @@ Notes, code, and configuration tracking my path toward becoming a data platform 
 - [Prerequisites](#prerequisites)
 - [Clone the repository](#clone-the-repository)
 - [Set up pre-commit hooks](#set-up-pre-commit-hooks)
+- [Workflows](#workflows)
 
 ## Prerequisites
 - Python 3.12 or newer
@@ -34,3 +35,6 @@ Verify the hooks run against the whole repository without run git commit:
 ```bash
 pre-commit run --all-files
 ```
+
+## Workflows
+All GitHub Actions workflows in this repo are cloned from the central [`ptanthang/workflow-templates`](https://github.com/ptanthang/workflow-templates) repository. Update the templates there to propagate changes.
