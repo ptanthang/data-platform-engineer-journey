@@ -1,4 +1,3 @@
--- Before linting
 SELECT
     a,
     b
